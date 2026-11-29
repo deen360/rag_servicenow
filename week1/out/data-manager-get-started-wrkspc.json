@@ -1,0 +1,90 @@
+{
+  "url": "https://www.servicenow.com/docs/r/servicenow-platform/configuration-management-database-cmdb/data-manager-get-started-wrkspc.html",
+  "scraped_at": "2026-11-29T15:44:44+00:00",
+  "fetch_method": "playwright",
+  "content_selector": "article",
+  "title": "Get started with CMDB Data Manager in CMDB Workspace • Brazil ServiceNow AI Platform Capabilities • Docs | ServiceNow",
+  "canonical_url": null,
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "ft-tenant-base-url": "https://www.servicenow.com/docs/"
+  },
+  "json_ld": [],
+  "h1": [
+    "Get started with CMDB Data Manager"
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Get started with CMDB Data Manager",
+      "id": "ariaid-title1"
+    },
+    {
+      "level": 2,
+      "text": "Before you begin",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "Procedure",
+      "id": null
+    },
+    {
+      "level": 2,
+      "text": "What to do next",
+      "id": null
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Get started with CMDB Data Manager",
+      "level": 1,
+      "id": "ariaid-title1",
+      "content_markdown": "Release version: Brazil\n\nUpdated September 10, 2026\n\n![](https://www.servicenow.com/docs/portal-asset/ico-clock) 1 minute to read\n\nThe Data Manager overview page in CMDB Workspace provides a dashboard view of Data Manager tasks, and lets you get started in using the CMDB Data Manager."
+    },
+    {
+      "heading": "Before you begin",
+      "level": 2,
+      "id": null,
+      "content_markdown": "Role required: sn_cmdb_admin"
+    },
+    {
+      "heading": "Procedure",
+      "level": 2,
+      "id": null,
+      "content_markdown": "1. Navigate to Workspaces > CMDB Workspace > Governance.\n2. Select Data Manager overview in the navigation bar. The Data Manager overview page provides the following cards:\n    - **Open tasks**: Count of the open tasks created for Data Manager policies. Drill down the card to open a list view with details of the tasks associated with the card.\n    - **Unassigned tasks**: Count of the open tasks created for Data Manager policies, which aren't assigned. Drill down the card to open a list view with details of the tasks associated with the card.\n    - **Pending tasks**: Tasks in Pending state, such as archive tasks where archive is still being processed.\n    - **Closed incomplete tasks**: Tasks that encountered errors while processing, resulting with the task not completing successfully. Such tasks are in a Closed Incomplete state.\n    - **Overdue tasks**: Count of tasks with a due date, such as attestation tasks, whose due date has passed.\n    - **Aging tasks**: A bar chart showing counts of tasks without a due date and with no activity for over the number of days specified by the sn_cmdb_ws.glide.cmdb.data.manager.aging.policy.task.timeframe system property (30 by default).\n    - **Policies failing evaluation**: Policies whose evaluation failed at some point and are in an error state. These policies require your attention, and after resolving any issues, you can publish them again.\n    - **Workload**\n        - Groups: Tasks that are assigned to a group.\n        - Individuals: Tasks that are assigned to individual users."
+    },
+    {
+      "heading": "What to do next",
+      "level": 2,
+      "id": null,
+      "content_markdown": "- [Create a CMDB Data Manager policy](https://www.servicenow.com/docs/r/zf4CFrQ4oaR8UN3GV4kT5g/Vh0a7mlqb5tcuH~QZasq9Q).\n- [Manage retirement definitions for CMDB Data Manager](https://www.servicenow.com/docs/r/zf4CFrQ4oaR8UN3GV4kT5g/Yg8H93P8Y1xKmRnL~hX7gQ?section=data-manager-manage-ret-def-wrkspc).\n- [Manage exclusion lists for CMDB Data Manager](https://www.servicenow.com/docs/r/zf4CFrQ4oaR8UN3GV4kT5g/C95qIz4Od1kldZA0s6Stgg).\n- [View CMDB Data Manager analytics](https://www.servicenow.com/docs/r/zf4CFrQ4oaR8UN3GV4kT5g/BHE8Yw17Em~_zYkT7WYseA).\n- View properties and other settings for CMDB Data Manager by selecting Settings in the left navigation pane. For details about the system properties associated with those settings, see [Components related to CMDB Data Manager](https://www.servicenow.com/docs/r/zf4CFrQ4oaR8UN3GV4kT5g/WfjkQxAOiSnivqzEp0oS8Q)."
+    }
+  ],
+  "tables": [],
+  "links": [
+    {
+      "text": "Create a CMDB Data Manager policy",
+      "href": "https://www.servicenow.com/docs/r/zf4CFrQ4oaR8UN3GV4kT5g/Vh0a7mlqb5tcuH~QZasq9Q"
+    },
+    {
+      "text": "Manage retirement definitions for CMDB Data Manager",
+      "href": "https://www.servicenow.com/docs/r/zf4CFrQ4oaR8UN3GV4kT5g/Yg8H93P8Y1xKmRnL~hX7gQ?section=data-manager-manage-ret-def-wrkspc"
+    },
+    {
+      "text": "Manage exclusion lists for CMDB Data Manager",
+      "href": "https://www.servicenow.com/docs/r/zf4CFrQ4oaR8UN3GV4kT5g/C95qIz4Od1kldZA0s6Stgg"
+    },
+    {
+      "text": "View CMDB Data Manager analytics",
+      "href": "https://www.servicenow.com/docs/r/zf4CFrQ4oaR8UN3GV4kT5g/BHE8Yw17Em~_zYkT7WYseA"
+    },
+    {
+      "text": "Components related to CMDB Data Manager",
+      "href": "https://www.servicenow.com/docs/r/zf4CFrQ4oaR8UN3GV4kT5g/WfjkQxAOiSnivqzEp0oS8Q"
+    }
+  ],
+  "text": "Get started with CMDB Data Manager Release version: Brazil Updated September 10, 2026 1 minute to read The Data Manager overview page in CMDB Workspace provides a dashboard view of Data Manager tasks, and lets you get started in using the CMDB Data Manager. Before you begin Role required: sn_cmdb_admin Procedure Navigate to Workspaces > CMDB Workspace > Governance . Select Data Manager overview in the navigation bar. The Data Manager overview page provides the following cards: Open tasks Count of the open tasks created for Data Manager policies. Drill down the card to open a list view with details of the tasks associated with the card. Unassigned tasks Count of the open tasks created for Data Manager policies, which aren't assigned. Drill down the card to open a list view with details of the tasks associated with the card. Pending tasks Tasks in Pending state, such as archive tasks where archive is still being processed. Closed incomplete tasks Tasks that encountered errors while processing, resulting with the task not completing successfully. Such tasks are in a Closed Incomplete state. Overdue tasks Count of tasks with a due date, such as attestation tasks, whose due date has passed. Aging tasks A bar chart showing counts of tasks without a due date and with no activity for over the number of days specified by the sn_cmdb_ws.glide.cmdb.data.manager.aging.policy.task.timeframe system property (30 by default). Policies failing evaluation Policies whose evaluation failed at some point and are in an error state. These policies require your attention, and after resolving any issues, you can publish them again. Workload Groups: Tasks that are assigned to a group. Individuals: Tasks that are assigned to individual users. What to do next Create a CMDB Data Manager policy . Manage retirement definitions for CMDB Data Manager . Manage exclusion lists for CMDB Data Manager . View CMDB Data Manager analytics . View properties and other settings for CMDB Data Manager by selecting Settings in the left navigation pane. For details about the system properties associated with those settings, see Components related to CMDB Data Manager .",
+  "text_length": 2159,
+  "markdown": "# Get started with CMDB Data Manager\n\nRelease version: Brazil\n\nUpdated September 10, 2026\n\n![](https://www.servicenow.com/docs/portal-asset/ico-clock) 1 minute to read\n\nThe Data Manager overview page in CMDB Workspace provides a dashboard view of Data Manager tasks, and lets you get started in using the CMDB Data Manager.\n\n## Before you begin\n\nRole required: sn_cmdb_admin\n\n## Procedure\n\n1. Navigate to Workspaces > CMDB Workspace > Governance.\n2. Select Data Manager overview in the navigation bar. The Data Manager overview page provides the following cards:\n    - **Open tasks**: Count of the open tasks created for Data Manager policies. Drill down the card to open a list view with details of the tasks associated with the card.\n    - **Unassigned tasks**: Count of the open tasks created for Data Manager policies, which aren't assigned. Drill down the card to open a list view with details of the tasks associated with the card.\n    - **Pending tasks**: Tasks in Pending state, such as archive tasks where archive is still being processed.\n    - **Closed incomplete tasks**: Tasks that encountered errors while processing, resulting with the task not completing successfully. Such tasks are in a Closed Incomplete state.\n    - **Overdue tasks**: Count of tasks with a due date, such as attestation tasks, whose due date has passed.\n    - **Aging tasks**: A bar chart showing counts of tasks without a due date and with no activity for over the number of days specified by the sn_cmdb_ws.glide.cmdb.data.manager.aging.policy.task.timeframe system property (30 by default).\n    - **Policies failing evaluation**: Policies whose evaluation failed at some point and are in an error state. These policies require your attention, and after resolving any issues, you can publish them again.\n    - **Workload**\n        - Groups: Tasks that are assigned to a group.\n        - Individuals: Tasks that are assigned to individual users.\n\n## What to do next\n\n- [Create a CMDB Data Manager policy](https://www.servicenow.com/docs/r/zf4CFrQ4oaR8UN3GV4kT5g/Vh0a7mlqb5tcuH~QZasq9Q).\n- [Manage retirement definitions for CMDB Data Manager](https://www.servicenow.com/docs/r/zf4CFrQ4oaR8UN3GV4kT5g/Yg8H93P8Y1xKmRnL~hX7gQ?section=data-manager-manage-ret-def-wrkspc).\n- [Manage exclusion lists for CMDB Data Manager](https://www.servicenow.com/docs/r/zf4CFrQ4oaR8UN3GV4kT5g/C95qIz4Od1kldZA0s6Stgg).\n- [View CMDB Data Manager analytics](https://www.servicenow.com/docs/r/zf4CFrQ4oaR8UN3GV4kT5g/BHE8Yw17Em~_zYkT7WYseA).\n- View properties and other settings for CMDB Data Manager by selecting Settings in the left navigation pane. For details about the system properties associated with those settings, see [Components related to CMDB Data Manager](https://www.servicenow.com/docs/r/zf4CFrQ4oaR8UN3GV4kT5g/WfjkQxAOiSnivqzEp0oS8Q).\n"
+}

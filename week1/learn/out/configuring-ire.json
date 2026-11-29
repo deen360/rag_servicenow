@@ -1,0 +1,64 @@
+{
+  "url": "https://www.servicenow.com/docs/r/servicenow-platform/configuration-management-database-cmdb/configuring-ire.html",
+  "scraped_at": "2026-11-29T16:24:39+00:00",
+  "fetch_method": "playwright",
+  "content_selector": "article",
+  "title": "How to create IRE-related rules and other necessary IRE configurations for your environment. • Brazil ServiceNow AI Platform Capabilities • Docs | ServiceNow",
+  "canonical_url": null,
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "ft-tenant-base-url": "https://www.servicenow.com/docs/"
+  },
+  "json_ld": [],
+  "h1": [
+    "Configuring CMDB Identification and Reconciliation"
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Configuring CMDB Identification and Reconciliation",
+      "id": "ariaid-title1"
+    },
+    {
+      "level": 2,
+      "text": "Configuration overview",
+      "id": null
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Configuring CMDB Identification and Reconciliation",
+      "level": 1,
+      "id": "ariaid-title1",
+      "content_markdown": "Release version: Brazil\n\nUpdated September 10, 2026\n\n![](https://www.servicenow.com/docs/portal-asset/ico-clock) 1 minute to read\n\nConfigure the necessary rules for CMDB Identification and Reconciliation (IRE) to function effectively."
+    },
+    {
+      "heading": "Configuration overview",
+      "level": 2,
+      "id": null,
+      "content_markdown": "- [Create identification rules](https://www.servicenow.com/docs/r/zf4CFrQ4oaR8UN3GV4kT5g/63F~KcB9VvjvfxP5vbmMXA) Identification rules are essential in correctly identifying CIs in the CMDB to prevent the creation of duplicate CIs. Effective identification rules help determine whether an incoming CI is added to the CMDB or used to update and existing CI.\n- [Create reconciliation rules](https://www.servicenow.com/docs/r/zf4CFrQ4oaR8UN3GV4kT5g/BaNCGMv8mN9WS73VMCh2zg) Static and dynamic reconciliation rules determine which discovery source is authorized to update which CI attributes. Reconciliation rules are important in preventing discovery sources from overwriting each other's updates to the same attribute values.\n- [Create data source rules](https://www.servicenow.com/docs/r/zf4CFrQ4oaR8UN3GV4kT5g/VwgNd9UMN3Mh~b5kqOzH9w)Data source rules prevent discovery sources from inserting new CIs for a specific class. Data source rules are useful in preventing untrusted discovery sources from creating new CIs while continuing to trust these discovery sources in updating existing CIs.\n- [Create dependent relationship rules](https://www.servicenow.com/docs/r/zf4CFrQ4oaR8UN3GV4kT5g/83THo_T8H61d49jA5svhQA)Dependent relationship rules define the dependency structure of the CI types and the relationship types in service definitions, which help in CI identification and in the construction of business service maps."
+    }
+  ],
+  "tables": [],
+  "links": [
+    {
+      "text": "Create identification rules",
+      "href": "https://www.servicenow.com/docs/r/zf4CFrQ4oaR8UN3GV4kT5g/63F~KcB9VvjvfxP5vbmMXA"
+    },
+    {
+      "text": "Create reconciliation rules",
+      "href": "https://www.servicenow.com/docs/r/zf4CFrQ4oaR8UN3GV4kT5g/BaNCGMv8mN9WS73VMCh2zg"
+    },
+    {
+      "text": "Create data source rules",
+      "href": "https://www.servicenow.com/docs/r/zf4CFrQ4oaR8UN3GV4kT5g/VwgNd9UMN3Mh~b5kqOzH9w"
+    },
+    {
+      "text": "Create dependent relationship rules",
+      "href": "https://www.servicenow.com/docs/r/zf4CFrQ4oaR8UN3GV4kT5g/83THo_T8H61d49jA5svhQA"
+    }
+  ],
+  "text": "Configuring CMDB Identification and Reconciliation Release version: Brazil Updated September 10, 2026 1 minute to read Configure the necessary rules for CMDB Identification and Reconciliation (IRE) to function effectively. Configuration overview Create identification rules Identification rules are essential in correctly identifying CIs in the CMDB to prevent the creation of duplicate CIs. Effective identification rules help determine whether an incoming CI is added to the CMDB or used to update and existing CI. Create reconciliation rules Static and dynamic reconciliation rules determine which discovery source is authorized to update which CI attributes. Reconciliation rules are important in preventing discovery sources from overwriting each other's updates to the same attribute values. Create data source rules Data source rules prevent discovery sources from inserting new CIs for a specific class. Data source rules are useful in preventing untrusted discovery sources from creating new CIs while continuing to trust these discovery sources in updating existing CIs. Create dependent relationship rules Dependent relationship rules define the dependency structure of the CI types and the relationship types in service definitions, which help in CI identification and in the construction of business service maps.",
+  "text_length": 1326,
+  "markdown": "# Configuring CMDB Identification and Reconciliation\n\nRelease version: Brazil\n\nUpdated September 10, 2026\n\n![](https://www.servicenow.com/docs/portal-asset/ico-clock) 1 minute to read\n\nConfigure the necessary rules for CMDB Identification and Reconciliation (IRE) to function effectively.\n\n## Configuration overview\n\n- [Create identification rules](https://www.servicenow.com/docs/r/zf4CFrQ4oaR8UN3GV4kT5g/63F~KcB9VvjvfxP5vbmMXA) Identification rules are essential in correctly identifying CIs in the CMDB to prevent the creation of duplicate CIs. Effective identification rules help determine whether an incoming CI is added to the CMDB or used to update and existing CI.\n- [Create reconciliation rules](https://www.servicenow.com/docs/r/zf4CFrQ4oaR8UN3GV4kT5g/BaNCGMv8mN9WS73VMCh2zg) Static and dynamic reconciliation rules determine which discovery source is authorized to update which CI attributes. Reconciliation rules are important in preventing discovery sources from overwriting each other's updates to the same attribute values.\n- [Create data source rules](https://www.servicenow.com/docs/r/zf4CFrQ4oaR8UN3GV4kT5g/VwgNd9UMN3Mh~b5kqOzH9w)Data source rules prevent discovery sources from inserting new CIs for a specific class. Data source rules are useful in preventing untrusted discovery sources from creating new CIs while continuing to trust these discovery sources in updating existing CIs.\n- [Create dependent relationship rules](https://www.servicenow.com/docs/r/zf4CFrQ4oaR8UN3GV4kT5g/83THo_T8H61d49jA5svhQA)Dependent relationship rules define the dependency structure of the CI types and the relationship types in service definitions, which help in CI identification and in the construction of business service maps.\n"
+}
